@@ -1,5 +1,7 @@
 /*
  * ErpMpm - demo prototype
+ * Author : Muhammad Rizal Yustriandi
+ * Version: 0.1.0 (Desember 2026)
  * Data contoh fiktif, disimpan di memori browser (reset saat reload).
  */
 (function () {

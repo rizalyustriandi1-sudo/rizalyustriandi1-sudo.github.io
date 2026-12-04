@@ -14,6 +14,10 @@ Prototipe tampilan sistem ERP terintegrasi operasional dan keuangan untuk perusa
 - Semua data adalah data contoh fiktif dan hanya disimpan di memori browser (kembali ke awal saat halaman dimuat ulang).
 - Role pengguna dapat diganti dari bilah atas untuk melihat perbedaan hak akses.
 
+## Pengembang
+
+Muhammad Rizal Yustriandi
+
 ## Struktur
 
 ```
