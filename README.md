@@ -1,4 +1,4 @@
-# Portofolio Fachrizal Abdullah
+# Portofolio Muhammad Rizal Yustriandi
 
 Halaman portofolio website dan otomasi yang saya rancang dan bangun sendiri.
 
