@@ -1,6 +1,6 @@
 # Portofolio Muhammad Rizal Yustriandi
 
-Halaman portofolio website dan otomasi yang saya rancang dan bangun sendiri.
+Halaman portofolio website dan otomasi yang saya rancang dan bangun untuk klien Fachrizal Abdullah, S.T.
 
 **Lihat langsung:** https://rizalyustriandi1-sudo.github.io/
 
