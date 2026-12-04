@@ -5,9 +5,7 @@ Halaman portofolio website dan otomasi yang saya rancang dan bangun untuk klien 
 **Lihat langsung:** https://rizalyustriandi1-sudo.github.io/
 
 ## Isi
-- **Bumi Tjipta Rekayasa** (https://www.bumitjipta.id/): website studio arsitektur & design-build, SEO lokal, dan asisten WhatsApp berbasis AI (n8n, Gemini, WhatsApp Cloud API).
-- **PT. Fasel Tjipta Indonesia** (https://faseltjiptaindonesia.github.io/): company profile dua bahasa di GitHub Pages.
-- **Bata Merah Cap GT** (https://batamerahcapgt.pages.dev/): website pabrik bata merah dengan kalkulator kebutuhan bata.
+- **Bumi Tjipta Rekayasa** (https://www.bumitjipta.id/): website studio arsitektur & design-build tiga bahasa, SEO lokal, dan asisten WhatsApp berbasis AI (n8n, Gemini, WhatsApp Cloud API) yang mencatat lead ke Google Sheets.
 
 Daftar repositori di halaman ini diambil otomatis dari GitHub API setiap kali halaman dibuka.
 
